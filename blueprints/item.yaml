@@ -18,8 +18,8 @@ form:
               highlight: 1
               default: false
               options:
-                true: 'YES'
-                false: 'NO'
+                1: 'YES'
+                0: 'NO'
               validate:
                 type: boolean
 
